@@ -1,0 +1,9 @@
+# Dataset et résultats générés par le notebook
+dataset/
+resultats/
+*.zip
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/

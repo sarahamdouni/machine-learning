@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib>=3.6
+seaborn>=0.12
+opencv-python
+scikit-image
+scikit-learn>=1.0
+PyYAML
+notebook
